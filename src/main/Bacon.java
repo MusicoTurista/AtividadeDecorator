@@ -1,6 +1,6 @@
 package main;
 
-class Bacon extends IngredienteDecorator {
+public class Bacon extends IngredienteDecorator {
     public Bacon(Hamburguer hamburguer) {
         super(hamburguer);
     }
